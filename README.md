@@ -4,7 +4,7 @@ A plugin for bhoptimer that provides features that can teleport to other player'
 - [shavitush/bhoptimer](https://github.com/shavitush/bhoptimer) >= 3.2.0
 - [Bara/Multi-Colors](https://github.com/Bara/Multi-Colors) (for compiling)
 # Installation
-Clone the repository and drag & drop `./addons` dictionary to `/foo/bar/cstrike/`.
+Clone the repository and drag & drop `./addons` directory to `/foo/bar/cstrike/`.
 # Commands
 ```
 !gcp - Show a menu that lists checkpoints that all players saved.
