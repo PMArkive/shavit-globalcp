@@ -2,7 +2,7 @@
 A plugin for bhoptimer that provides features that can teleport to other player's checkpoints.
 - note: If your server sets `shavit_checkpoints_enabled` to `0`, do not use this plugin.
 # Dependencies
-- [bhoptimer](https://github.com/shavitush/bhoptimer) >= 3.2.0 (temporarily not avaliable)
+- [bhoptimer](https://github.com/shavitush/bhoptimer) >= 3.2.0
 - multicolors (for compiling)
 # Installation
 Clone the repository and drag & drop `./addons` dictionary to `/foo/bar/cstrike/`.
