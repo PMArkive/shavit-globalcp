@@ -261,10 +261,10 @@ public int MenuHandler_GlobalCheckpoints(Menu menu, MenuAction action, int param
 		} else if (StrEqual(sInfo, "export")) {
 			char sSaveInfo[64];
 
-			cp_cache_t cpcache;
-			Shavit_GetCheckpoint(param1, gI_CheckpointSelected[param1], cpcache);
+			global_cp_cache_t checkpoint;
+			gA_GlobalCheckpoints.GetArray(gI_CheckpointSelected[param1] - 1, checkpoint, sizeof(checkpoint));
 
-			GetCheckpointInfo(cpcache, sSaveInfo, sizeof(sSaveInfo));
+			GetCheckpointInfo(checkpoint.cpcache, sSaveInfo, sizeof(sSaveInfo));
 			CPrintToChat(param1, "{white}sm_saveloc %s", sSaveInfo);
 		} else if (StrEqual(sInfo, "cpmenu")) {
 			FakeClientCommandEx(param1, "sm_checkpoints");
