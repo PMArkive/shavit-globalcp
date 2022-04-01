@@ -20,7 +20,7 @@
 enum struct global_cp_cache_t {
 	cp_cache_t cpcache;
 	char sPlayerName[32];
-	int iCheckpointNumber;  // begins from 1
+	int iCheckpointNumber;
 	int iSaveTime;
 }
 
@@ -30,7 +30,7 @@ ConVar gCV_MaxCP_Segmented = null;
 
 ArrayList gA_GlobalCheckpoints = null;
 
-int gI_CheckpointsSaved;    // begins from 1, 0 if no checkpoints
+int gI_CheckpointsSaved;
 int gI_CheckpointSelected[MAXPLAYERS + 1];
 
 /* -- Plugin Info -- */
@@ -72,7 +72,7 @@ public void OnClientDisconnect(int client) {
 }
 
 /* -- Prevent memory leak..?? -- */
-// nope temperarily 🥰
+// nope temporarily 🥰
 
 /* -- Commands -- */
 public Action Command_GlobalCheckpoints(int client, any args) {
