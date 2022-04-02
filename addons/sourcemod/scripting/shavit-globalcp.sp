@@ -327,7 +327,7 @@ bool TeleportToGlobalCheckpoint(int client, int index) {
 	global_cp_cache_t checkpoint;
 	gA_GlobalCheckpoints.GetArray(index - 1, checkpoint, sizeof(checkpoint));
 	
-	Shavit_LoadCheckpointCache(client, checkpoint.cpcache, -1, sizeof(cp_cache_t));
+	Shavit_LoadCheckpointCache(client, checkpoint.cpcache, 0, sizeof(cp_cache_t));
 	Shavit_ResumeTimer(client);
 
 	return true;
