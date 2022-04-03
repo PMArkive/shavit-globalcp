@@ -3,6 +3,8 @@
  * by: Shahrazad
  */
 
+// BUG TO FIX: not entered practice mode
+
 #include <sourcemod>
 #include <shavit/core>
 #include <shavit/checkpoints>
