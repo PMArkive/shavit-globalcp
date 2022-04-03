@@ -1,4 +1,3 @@
-/* -- Save checkpoints to gA_GlobalCheckpoints -- */
 void OnCheckpointCacheSaved(int client, cp_cache_t cache) {
         global_cp_cache_t checkpoint;
 	checkpoint.cpcache = cache;
@@ -24,8 +23,7 @@ void OnCheckpointCacheSaved(int client, cp_cache_t cache) {
 	gI_CheckpointsSaved++;
 }
 
-/* -- Teleport the player to the global checkpoint that is selected -- */
-bool TeleportToGlobalCheckpoint(int client, int index) {
+bool OnTeleportToGlobalCheckpoint(int client, int index) {
 	if (Shavit_IsPaused(client)) {
 		CPrintToChat(client, "%T", "GCPTimerResume", client);
 
@@ -41,8 +39,7 @@ bool TeleportToGlobalCheckpoint(int client, int index) {
 	return true;
 }
 
-/* -- Save the global checkpoint to the client's checkpoint menu -- */
-bool SaveGlobalCheckpointForPlayer(int client, int index) {
+bool OnSaveGlobalCheckpointForPlayer(int client, int index) {
 	if (Shavit_IsPaused(client)) {
 		CPrintToChat(client, "%T", "GCPTimerResume", client);
 
@@ -62,8 +59,7 @@ bool SaveGlobalCheckpointForPlayer(int client, int index) {
 	return true;
 }
 
-/* -- Save a customized checkpoint -- */
-int SaveLocation(int client, char sSavelocInfo[9][8]) {
+int OnSaveLocation(int client, char sSavelocInfo[9][8]) {
 	int iStyle = Shavit_GetBhopStyle(client);
 	global_cp_cache_t checkpoint;
 

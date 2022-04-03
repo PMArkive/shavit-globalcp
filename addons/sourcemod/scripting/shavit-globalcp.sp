@@ -43,6 +43,8 @@ public Plugin myinfo = {
 #include "shavit-globalcp/menu.sp"
 #include "shavit-globalcp/misc.sp"
 
+
+/* -- Plugin Initialization */
 public void OnPluginStart() {
 	LoadTranslations("shavit-globalcp.phrases");
 	RegisterCommand();
@@ -58,6 +60,24 @@ public void OnMapEnd() {
 	delete gA_GlobalCheckpoints;
 }
 
+/* -- Plugin Functions -- */
+
+/* -- Save checkpoints to gA_GlobalCheckpoints -- */
 public void Shavit_OnCheckpointCacheSaved(int client, cp_cache_t cpcache, int index, int target) {
 	OnCheckpointCacheSaved(client, cpcache);
+}
+
+/* -- Teleport the player to the global checkpoint that is selected -- */
+public bool TeleportToGlobalCheckpoint(int client, int index) {
+	return OnTeleportToGlobalCheckpoint(client, index);
+}
+
+/* -- Save the global checkpoint to the client's checkpoint menu -- */
+public bool SaveGlobalCheckpointForPlayer(int client, int index) {
+	return OnSaveGlobalCheckpointForPlayer(client, index);
+}
+
+/* -- Save a customized checkpoint -- */
+public int SaveLocation(int client, char sSavelocInfo[9][8]) {
+	return OnSaveLocation(client, sSavelocInfo);
 }
