@@ -10,6 +10,7 @@
 #define GLOBALCP_NAME		"[shavit] Global Checkpoints"
 #define GLOBALCP_AUTHOR		"Shahrazad"
 #define GLOBALCP_DESCRIPTION	"Show a menu that lists checkpoints that all players saved."
+#define GLOBALCP_VERSION	SHAVIT_VERSION
 
 #pragma newdecls required
 #pragma semicolon 1
@@ -34,7 +35,7 @@ public Plugin myinfo = {
 	name		=	GLOBALCP_NAME,
 	author		=	GLOBALCP_AUTHOR,
 	description	=	GLOBALCP_DESCRIPTION,
-	version		=	SHAVIT_VERSION
+	version		=	GLOBALCP_VERSION
 }
 
 #include "shavit-globalcp/checkpoints.sp"
