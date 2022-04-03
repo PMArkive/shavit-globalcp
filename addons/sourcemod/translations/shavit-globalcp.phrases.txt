@@ -40,9 +40,11 @@
 		"#format"	"{1:s}"
 		"en"		"{white}To {lightgreen}recreate{white} the checkpoint: sm_saveloc {1}"
 	}
+	// Menu translations
+	// Please do not add color tags to them.
 	"GCPMenuTitle"
 	{
-		"en"		"Choose a checkpoint to teleport:\n!!! Timer will be stopped if teleporting.\n "
+		"en"		"Choose a checkpoint to teleport\n!!! Timer will be stopped if teleporting.\n "
 	}
 	"GCPMenuSave"
 	{
@@ -68,26 +70,26 @@
 	{
 		"en"		"Nothing temporarily"
 	}
-	"GCPJustNow"
+	"GCPMenuJustNow"
 	{
 		"en"		"Just now"
 	}
-	"GCPSecondsAgo"
+	"GCPMenuSecondsAgo"
 	{
 		"#format"	"{1:d}"
 		"en"		"{1} seconds ago"
 	}
-	"GCPMinutesAgo"
+	"GCPMenuMinutesAgo"
 	{
 		"#format"	"{1:d}"
 		"en"		"{1} minutes ago"
 	}
-	"GCPMinuteAgo"
+	"GCPMenuMinuteAgo"
 	{
 		"#format"	"{1:d}"
 		"en"		"{1} minute ago"
 	}
-	"GCPLongLongAgo"
+	"GCPMenuLongLongAgo"
 	{
 		"en"		"long long ago..."
 	}

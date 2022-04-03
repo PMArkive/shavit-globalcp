@@ -105,11 +105,11 @@ static void GetFormatedLapsedTime(int client, int timestamp, int currentTime, ch
 	int iLapsedTime = currentTime - timestamp;
 
 	if (iLapsedTime < 10)
-		FormatEx(buffer, size, "%T", "GCPJustNow", client);
+		FormatEx(buffer, size, "%T", "GCPMenuJustNow", client);
 	else if (iLapsedTime >= 10 && iLapsedTime < 61)
-		FormatEx(buffer, size, "%T", "GCPSecondsAgo", client, iLapsedTime);
+		FormatEx(buffer, size, "%T", "GCPMenuSecondsAgo", client, iLapsedTime);
 	else if (iLapsedTime >= 61 && iLapsedTime < 3601)
-		FormatEx(buffer, size, "%T", iLapsedTime / 60 == 1 ? "GCPMinuteAgo" : "GCPMinutesAgo", client, iLapsedTime / 60);
+		FormatEx(buffer, size, "%T", iLapsedTime / 60 == 1 ? "GCPMenuMinuteAgo" : "GCPMenuMinutesAgo", client, iLapsedTime / 60);
 	else
-		FormatEx(buffer, size, "%T", "GCPLongLongAgo", client);
+		FormatEx(buffer, size, "%T", "GCPMenuLongLongAgo", client);
 }

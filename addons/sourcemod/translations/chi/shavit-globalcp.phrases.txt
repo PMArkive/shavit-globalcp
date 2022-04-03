@@ -40,9 +40,11 @@
 		"#format"	"{1:s}"
 		"chi"		"{white}如需{lightgreen}复刻{white}存点请输入: sm_saveloc {1}"
 	}
+	// 菜单类翻译
+	// 请不要再这些翻译里面加颜色标签
 	"GCPMenuTitle"
 	{
-		"chi"		"使用他人存点:\n!!! 读点会中止计时\n "
+		"chi"		"使用他人存点\n!!! 读点会中止计时\n "
 	}
 	"GCPMenuSave"
 	{
@@ -68,26 +70,26 @@
 	{
 		"chi"		"暂无存点"
 	}
-	"GCPJustNow"
+	"GCPMenuJustNow"
 	{
 		"chi"		"刚刚"
 	}
-	"GCPSecondsAgo"
+	"GCPMenuSecondsAgo"
 	{
 		"#format"	"{1:d}"
 		"chi"		"{1} 秒前"
 	}
-	"GCPMinutesAgo"
+	"GCPMenuMinutesAgo"
 	{
 		"#format"	"{1:d}"
 		"chi"		"{1} 分钟前"
 	}
-	"GCPMinuteAgo"
+	"GCPMenuMinuteAgo"
 	{
 		"#format"	"{1:d}"
 		"chi"		"{1} 分钟前"
 	}
-	"GCPLongLongAgo"
+	"GCPMenuLongLongAgo"
 	{
 		"chi"		"很久以前..."
 	}
