@@ -1,16 +1,16 @@
-void OnCheckpointCacheSaved(int client, cp_cache_t cache) {
+void OnCheckpointCacheSaved(int client, cp_cache_t cpcache) {
         global_cp_cache_t checkpoint;
-	checkpoint.cpcache = cache;
+	checkpoint.cpcache = cpcache;
 
 	// clone handles
-	if (cache.aFrames)
-		checkpoint.cpcache.aFrames = cache.aFrames.Clone();
-	if (cache.aEvents)
-		checkpoint.cpcache.aEvents = cache.aEvents.Clone();
-	if (cache.aOutputWaits)
-		checkpoint.cpcache.aOutputWaits = cache.aOutputWaits.Clone();
-	if (cache.customdata)
-		checkpoint.cpcache.customdata = view_as<StringMap>(CloneHandle(cache.customdata));
+	if (cpcache.aFrames)
+		checkpoint.cpcache.aFrames = cpcache.aFrames.Clone();
+	if (cpcache.aEvents)
+		checkpoint.cpcache.aEvents = cpcache.aEvents.Clone();
+	if (cpcache.aOutputWaits)
+		checkpoint.cpcache.aOutputWaits = cpcache.aOutputWaits.Clone();
+	if (cpcache.customdata)
+		checkpoint.cpcache.customdata = view_as<StringMap>(CloneHandle(cpcache.customdata));
 
 	GetClientName(client, checkpoint.sPlayerName, sizeof(checkpoint.sPlayerName));
 	checkpoint.iCheckpointNumber = gI_CheckpointsSaved + 1;
