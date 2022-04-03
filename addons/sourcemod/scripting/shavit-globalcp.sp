@@ -72,7 +72,9 @@ public void OnClientDisconnect(int client) {
 }
 
 /* -- Prevent memory leak..?? -- */
-// nope temporarily 🥰
+public void OnMapEnd() {
+	delete gA_GlobalCheckpoints;
+}
 
 /* -- Commands -- */
 public Action Command_GlobalCheckpoints(int client, any args) {
