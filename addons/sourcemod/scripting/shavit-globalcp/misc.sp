@@ -4,10 +4,10 @@ void GetCvar() {
 	gCV_MaxCP_Segmented = FindConVar("shavit_checkpoints_maxcp_seg");
 }
 
-void InitList(bool FirstLoad = false) {
+void InitList(bool firstLoad = false) {
         gA_GlobalCheckpoints = new ArrayList(sizeof(global_cp_cache_t));
 
-        if (FirstLoad)
+        if (firstLoad)
                 return;
 
         gI_CheckpointsSaved = 0;
