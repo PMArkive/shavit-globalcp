@@ -41,7 +41,7 @@
 		"chi"		"{white}如需{lightgreen}复刻{white}存点请输入: sm_saveloc {1}"
 	}
 	// 菜单类翻译
-	// 请不要再这些翻译里面加颜色标签
+	// 请不要在这些翻译里面加颜色标签
 	"GCPMenuTitle"
 	{
 		"chi"		"使用他人存点\n!!! 读点会中止计时\n "
