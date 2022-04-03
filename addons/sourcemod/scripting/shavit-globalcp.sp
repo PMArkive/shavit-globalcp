@@ -1,9 +1,11 @@
-// !!! Please make sure that your timer has been updated to 3.2.0 or higher, or stuff _WILL_ break.
-#include <sourcemod>
+/**
+ * Module of shavit's Timer - Global Checkpoints
+ * by: Shahrazad
+ */
 
+#include <sourcemod>
 #include <shavit/core>
 #include <shavit/checkpoints>
-
 #include <multicolors>
 #include <sdktools>
 
@@ -43,8 +45,8 @@ public Plugin myinfo = {
 #include "shavit-globalcp/menu.sp"
 #include "shavit-globalcp/misc.sp"
 
+/* == [ INITIALIZE ] == */
 
-/* -- Plugin Initialization */
 public void OnPluginStart() {
 	LoadTranslations("shavit-globalcp.phrases");
 	RegisterCommand();
@@ -60,7 +62,7 @@ public void OnMapEnd() {
 	delete gA_GlobalCheckpoints;
 }
 
-/* -- Plugin Functions -- */
+/* == [ FUNCTIONS ] == */
 
 /* -- Save checkpoints to gA_GlobalCheckpoints -- */
 public void Shavit_OnCheckpointCacheSaved(int client, cp_cache_t cpcache, int index, int target) {
