@@ -11,9 +11,6 @@ void OnCheckpointCacheSaved(int client, cp_cache_t cache) {
 		checkpoint.cpcache.aOutputWaits = cache.aOutputWaits.Clone();
 	if (cache.customdata)
 		checkpoint.cpcache.customdata = view_as<StringMap>(CloneHandle(cache.customdata));
-	
-	// no need to preserve it, load all cps from the menu and switch to practice mode or stop timer
-	checkpoint.cpcache.iSteamID = -1;
 
 	GetClientName(client, checkpoint.sPlayerName, sizeof(checkpoint.sPlayerName));
 	checkpoint.iCheckpointNumber = gI_CheckpointsSaved + 1;
@@ -31,9 +28,19 @@ bool OnTeleportToGlobalCheckpoint(int client, int index) {
 	}
 
 	global_cp_cache_t checkpoint;
-	gA_GlobalCheckpoints.GetArray(index - 1, checkpoint, sizeof(checkpoint));
+	gA_GlobalCheckpoints.GetArray(index - 1, checkpoint, sizeof(global_cp_cache_t));
+
+
+	if(IsNullVector(checkpoint.cpcache.fPosition)) {
+		return false;
+	}
+
+	if(Shavit_InsideZone(client, Zone_Start, -1)) {
+		Shavit_StopTimer(client);
+	}
 	
 	Shavit_LoadCheckpointCache(client, checkpoint.cpcache, 0, sizeof(cp_cache_t));
+	Shavit_SetPracticeMode(client, true, true);
 	Shavit_ResumeTimer(client);
 
 	return true;
