@@ -66,6 +66,8 @@ public void OnMapEnd() {
 /* == [ FUNCTIONS ] == */
 
 /* -- Save checkpoints to gA_GlobalCheckpoints -- */
+// edit: 只调用存点index而不复制cpcache
+// implement: cvar shavit_gcp_deleteonclientdeletecp 1 = 玩家删除存点前取出存档数据, 保留存点. 0 = 存档将随之从菜单中一同删除. (可以利用 Shavit_OnDelete())
 public void Shavit_OnCheckpointCacheSaved(int client, cp_cache_t cpcache, int index, int target) {
 	OnCheckpointCacheSaved(client, cpcache);
 }
