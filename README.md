@@ -2,7 +2,7 @@
 A plugin for bhoptimer that provides features that can teleport to other player's checkpoints.
 # Dependencies
 - [shavitush/bhoptimer](https://github.com/shavitush/bhoptimer) >= 3.2.0
-- [Bara/Multi-Colors](https://github.com/Bara/Multi-Colors) (for compiling)
+- [Bara/Multi-Colors](https://github.com/Bara/Multi-Colors) (for compiling & translations)
 # Installation
 Clone the repository and drag & drop `./addons` directory to `/foo/bar/cstrike/`.
 # Commands
