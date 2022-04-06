@@ -2,9 +2,8 @@ void OnCheckpointCacheSaved(int client, cp_cache_t cpcache) {
         global_cp_cache_t checkpoint;
 	checkpoint.cpcache = cpcache;
 
-	// clone handles
-	if (cpcache.aFrames)
-		checkpoint.cpcache.aFrames = cpcache.aFrames.Clone();
+	delete checkpoint.cpcache.aFrames;
+
 	if (cpcache.aEvents)
 		checkpoint.cpcache.aEvents = cpcache.aEvents.Clone();
 	if (cpcache.aOutputWaits)
