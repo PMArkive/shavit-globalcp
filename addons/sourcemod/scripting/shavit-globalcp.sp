@@ -67,6 +67,9 @@ public void OnMapEnd() {
 
 /* -- Save checkpoints to gA_GlobalCheckpoints -- */
 public void Shavit_OnCheckpointCacheSaved(int client, cp_cache_t cpcache, int index, int target) {
+	if (index == -1) // dont save persistent cpcache
+		return;
+
 	OnCheckpointCacheSaved(client, cpcache);
 }
 
